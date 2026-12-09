@@ -1,2 +1,2 @@
 # Latest blog post(s), kept by scripts/build_site.py. No need to edit.
-2026-12-02 | Research that comes from nowhere | https://profling.beehiiv.com/p/research-that-comes-from-nowhere
+2026-12-08 | Stop asking me if your work is interesting | https://profling.beehiiv.com/p/stop-asking-me-if-your-work-is-interesting
